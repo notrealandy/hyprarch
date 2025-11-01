@@ -1,0 +1,36 @@
+{
+  "layer": "top",
+  "position": "top",
+  "spacing": 0,
+  "margin": 0,
+  "modules-left": ["custom/logo", "hyprland/workspaces"],
+  "modules-center": [],
+  "modules-right": ["pulseaudio", "network", "battery", "custom/clock"],
+
+
+  "custom/logo": {
+    "format": ""
+  },
+
+  "custom/clock": {
+    "exec": "date +'%a %b %d %-l:%M%p'",
+    "interval": 60
+  },
+
+  "pulseaudio": {
+    "format": "🔊 {volume}%",
+    "format-muted": "  muted",
+    "on-click": "pavucontrol"
+  },
+
+  "network": {
+    "format-wifi": "🛜",
+    "format-ethernet": "🖥️",
+    "format-disconnected": "⚠️  no network"
+  },
+
+  "battery": {
+    "format": "{capacity}% {icon}",
+    "format-icons": ["", "", "", "", ""]
+  }
+}

@@ -1,0 +1,9 @@
+show=drun
+prompt=Search...
+allow_images=true
+insensitive=true
+term=kitty
+hide_scroll=true
+width=40%
+lines=10
+no_actions=true

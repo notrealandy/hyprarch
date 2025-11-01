@@ -1,0 +1,39 @@
+* {
+  font-family: "JetBrainsMono Nerd Font", monospace;
+  font-size: 14px;
+  font-weight: 600;
+  color: #cdd6f4;
+}
+
+#waybar {
+  background-color: rgba(0, 0, 0, 0.25);
+}
+
+#custom-logo,
+#workspaces,
+#custom-clock,
+#battery,
+#network,
+#pulseaudio {
+  padding: 0 10px;
+}
+
+#custom-logo {
+  color: #ffffff;
+  font-weight: 900;
+  margin-left: 10px;
+}
+
+#workspaces {
+  color: rgb(82, 82, 82);
+}
+
+#workspaces:active,
+#workspaces:hover {
+  color: #ffffff;
+}
+
+
+/* #custom-logo:hover {
+  background-color: red;
+} */
